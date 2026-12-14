@@ -89,6 +89,8 @@ app.use("/listing", listingRouter);
 app.use("/listing/:id/reviews",reviewsRouter);
 app.use("/",userRouter);
 
+app.get("/ping", (req, res) => res.send("pong"));
+
 
 // Catch-all route for undefined routes
 app.all("/{*splat}", (req, res, next) => {
